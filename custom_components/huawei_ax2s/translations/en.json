@@ -1,0 +1,118 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Huawei AX2S router",
+        "description": "Enter the local IP address of the AX2S without http:// or a trailing slash. In repeater mode, check the device list on your modem. Use the AX2S admin password.",
+        "data": {
+          "host": "Router address",
+          "password": "Password"
+        }
+      },
+      "reconfigure": {
+        "title": "Huawei AX2S router",
+        "description": "Enter the local IP address of the AX2S without http:// or a trailing slash. In repeater mode, check the device list on your modem. Use the AX2S admin password.",
+        "data": {
+          "host": "Router address",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to the router again",
+        "description": "The router refused the stored password. Enter the password of the router's web page.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong password. After 3 mistakes the router locks access for a while.",
+      "bloqueado": "The router locked access after too many attempts. Wait a few minutes.",
+      "ocupado": "The router reached its limit of signed-in users. Sign out of its page and try again.",
+      "cannot_connect": "The router did not answer at this address.",
+      "resposta_invalida": "The router answered in an unexpected way. Check the Home Assistant log.",
+      "invalid_host": "Enter only the local AX2S address, without http://, spaces or a path."
+    },
+    "abort": {
+      "already_configured": "This router is already configured.",
+      "outro_roteador": "This is another router. Add a new configuration.",
+      "reauth_successful": "Password updated.",
+      "reconfigure_successful": "Configuration updated."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "ligacao": {
+        "name": "Link to the modem"
+      },
+      "wifi_24": {
+        "name": "Wi-Fi 2.4 GHz"
+      },
+      "wifi_5": {
+        "name": "Wi-Fi 5 GHz"
+      },
+      "atualizacao": {
+        "name": "Update"
+      }
+    },
+    "sensor": {
+      "meio": {
+        "name": "Link type",
+        "state": {
+          "cabo": "Cable",
+          "2_4g": "Wi-Fi 2.4 GHz",
+          "5g": "Wi-Fi 5 GHz",
+          "misto": "Cable and Wi-Fi"
+        }
+      },
+      "sinal": {
+        "name": "Link signal"
+      },
+      "canal": {
+        "name": "Link channel"
+      },
+      "ligado_desde": {
+        "name": "Up since"
+      },
+      "aparelhos": {
+        "name": "Connected devices"
+      },
+      "aparelhos_cabo": {
+        "name": "Devices on cable"
+      },
+      "aparelhos_24": {
+        "name": "Devices on 2.4 GHz"
+      },
+      "aparelhos_5": {
+        "name": "Devices on 5 GHz"
+      },
+      "coleta": {
+        "name": "Polling",
+        "state": {
+          "ativa": "Active",
+          "pausada": "Paused"
+        }
+      },
+      "sinal_aparelho": {
+        "name": "Signal of {aparelho}"
+      },
+      "baixado_aparelho": {
+        "name": "Downloaded by {aparelho}"
+      },
+      "enviado_aparelho": {
+        "name": "Uploaded by {aparelho}"
+      }
+    }
+  },
+  "exceptions": {
+    "senha_recusada": {
+      "message": "The router refused the password."
+    },
+    "falha_leitura": {
+      "message": "Failed to read the router: {erro}"
+    },
+    "roteador_ocupado": {
+      "message": "The router is full or locked the login. Next attempt in 10 minutes."
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Roteador Huawei AX2S",
+        "description": "Informe o IP local do AX2S sem http:// nem barra final. Em modo repetidor, consulte a lista de aparelhos do modem. Use a senha de administração do AX2S.",
+        "data": {
+          "host": "Endereço do roteador",
+          "password": "Senha"
+        }
+      },
+      "reconfigure": {
+        "title": "Roteador Huawei AX2S",
+        "description": "Informe o IP local do AX2S sem http:// nem barra final. Em modo repetidor, consulte a lista de aparelhos do modem. Use a senha de administração do AX2S.",
+        "data": {
+          "host": "Endereço do roteador",
+          "password": "Senha"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Entrar no roteador de novo",
+        "description": "O roteador recusou a senha guardada. Informe a senha da página do roteador.",
+        "data": {
+          "password": "Senha"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Senha incorreta. Após 3 erros o roteador bloqueia o acesso por algum tempo.",
+      "bloqueado": "O roteador bloqueou o acesso por excesso de tentativas. Aguarde alguns minutos.",
+      "ocupado": "O roteador atingiu o limite de usuários conectados. Saia da página dele e tente de novo.",
+      "cannot_connect": "O roteador não respondeu nesse endereço.",
+      "resposta_invalida": "O roteador respondeu de um jeito inesperado. Veja o registro do Home Assistant.",
+      "invalid_host": "Informe somente o endereço local do AX2S, sem http://, espaços ou caminho."
+    },
+    "abort": {
+      "already_configured": "Este roteador já está configurado.",
+      "outro_roteador": "Este é outro roteador. Adicione uma nova configuração.",
+      "reauth_successful": "Senha atualizada.",
+      "reconfigure_successful": "Configuração atualizada."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "ligacao": {
+        "name": "Ligação com o modem"
+      },
+      "wifi_24": {
+        "name": "Wi-Fi 2,4 GHz"
+      },
+      "wifi_5": {
+        "name": "Wi-Fi 5 GHz"
+      },
+      "atualizacao": {
+        "name": "Atualização"
+      }
+    },
+    "sensor": {
+      "meio": {
+        "name": "Meio da ligação",
+        "state": {
+          "cabo": "Cabo",
+          "2_4g": "Wi-Fi 2,4 GHz",
+          "5g": "Wi-Fi 5 GHz",
+          "misto": "Cabo e Wi-Fi"
+        }
+      },
+      "sinal": {
+        "name": "Sinal da ligação"
+      },
+      "canal": {
+        "name": "Canal da ligação"
+      },
+      "ligado_desde": {
+        "name": "Ligado desde"
+      },
+      "aparelhos": {
+        "name": "Aparelhos conectados"
+      },
+      "aparelhos_cabo": {
+        "name": "Aparelhos no cabo"
+      },
+      "aparelhos_24": {
+        "name": "Aparelhos no 2,4 GHz"
+      },
+      "aparelhos_5": {
+        "name": "Aparelhos no 5 GHz"
+      },
+      "coleta": {
+        "name": "Coleta",
+        "state": {
+          "ativa": "Ativa",
+          "pausada": "Pausada"
+        }
+      },
+      "sinal_aparelho": {
+        "name": "Sinal de {aparelho}"
+      },
+      "baixado_aparelho": {
+        "name": "Baixado por {aparelho}"
+      },
+      "enviado_aparelho": {
+        "name": "Enviado por {aparelho}"
+      }
+    }
+  },
+  "exceptions": {
+    "senha_recusada": {
+      "message": "O roteador recusou a senha."
+    },
+    "falha_leitura": {
+      "message": "Falha ao ler o roteador: {erro}"
+    },
+    "roteador_ocupado": {
+      "message": "O roteador está cheio ou bloqueou o login. Nova tentativa em 10 minutos."
+    }
+  }
+}

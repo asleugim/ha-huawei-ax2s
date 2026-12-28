@@ -1,0 +1,13 @@
+{
+  "domain": "huawei_ax2s",
+  "name": "Huawei AX2S",
+  "codeowners": ["@asleugim"],
+  "config_flow": true,
+  "documentation": "https://github.com/asleugim/ha-huawei-ax2s#readme",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/asleugim/ha-huawei-ax2s/issues",
+  "loggers": ["custom_components.huawei_ax2s"],
+  "requirements": [],
+  "version": "1.0.1"
+}

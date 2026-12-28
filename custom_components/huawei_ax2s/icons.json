@@ -1,0 +1,19 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "wifi_24": {"default": "mdi:wifi", "state": {"off": "mdi:wifi-off"}},
+      "wifi_5": {"default": "mdi:wifi", "state": {"off": "mdi:wifi-off"}}
+    },
+    "sensor": {
+      "meio": {"default": "mdi:router-network"},
+      "canal": {"default": "mdi:access-point"},
+      "aparelhos": {"default": "mdi:devices"},
+      "aparelhos_cabo": {"default": "mdi:ethernet"},
+      "aparelhos_24": {"default": "mdi:wifi"},
+      "aparelhos_5": {"default": "mdi:wifi"},
+      "baixado_aparelho": {"default": "mdi:download"},
+      "enviado_aparelho": {"default": "mdi:upload"},
+      "coleta": {"default": "mdi:sync", "state": {"pausada": "mdi:pause-circle-outline"}}
+    }
+  }
+}

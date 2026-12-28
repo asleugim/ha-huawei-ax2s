@@ -1,0 +1,47 @@
+name: Relatar erro
+description: Algo falhou ao instalar, configurar ou ler o roteador.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta conversa é pública. Retire senhas, cookies, tokens, IPs, MACs, números de série e nomes de aparelhos.
+        Para falhas de segurança, siga o SECURITY.md e evite publicar os detalhes aqui.
+  - type: input
+    id: versoes
+    attributes:
+      label: Versões do Home Assistant e do Huawei AX2S
+      placeholder: "Ex. 2026.12.3 e 1.0.1"
+    validations:
+      required: true
+  - type: input
+    id: roteador
+    attributes:
+      label: Modelo e firmware do roteador
+      placeholder: "Ex. WS7000-42 e 2.1.0.221"
+    validations:
+      required: true
+  - type: dropdown
+    id: modo
+    attributes:
+      label: Como o AX2S se conecta à rede principal?
+      options:
+        - Repetidor via Wi-Fi
+        - Cabo de rede
+        - Roteador principal
+        - Outro ou desconhecido
+  - type: dropdown
+    id: instalacao
+    attributes:
+      label: Método de instalação
+      options:
+        - HACS
+        - Cópia manual
+        - instalar.sh
+        - Outro
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Como reproduzir
+      description: Descreva os passos, o resultado esperado e o que aconteceu. Inclua apenas a mensagem de erro revisada.
+    validations:
+      required: true

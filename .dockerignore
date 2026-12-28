@@ -1,0 +1,3 @@
+# A imagem de testes instala apenas dependências. O código é montado em modo de leitura.
+**
+!Dockerfile.testes
